@@ -1320,7 +1320,7 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
         This specification supports {{MediaDecodingType}} values of {{file}},
         {{media-source}} or {{MediaDecodingType/webrtc}} as well as
         {{MediaEncodingType}} values of {{record}} and
-        {{MediaDecodingType/webrtc}}.
+        {{MediaEncodingType/webrtc}}.
       </p>
       <p>
         In realtime communications supported by [[webrtc]], media is
