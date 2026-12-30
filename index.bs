@@ -1017,13 +1017,13 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
           <li>
             If |transferFunction| is present and is not valid for |mimeType|, return
             <code>unsupported</code>.
-          </li>
             <p class="note">
               User agents should refer to the video codec specification for the codec named by
               |mimeType| to determine valid values for |colorGamut| and |transferFunction|.
-
-              Issue(245): How do we ensure interop in validation steps here?
             </p>
+
+            Issue(245): How do we ensure interop in validation steps here?
+          </li>
           <li>
             If |mimeType| is not [=supported by the user agent=], return
             <code>unsupported</code>.
@@ -1061,7 +1061,6 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
           <li>
             Let <var>emeConfiguration</var> be a new
             {{MediaKeySystemConfiguration}}, and initialize it as follows:
-          </li>
           <ol>
             <li>
               Set the {{MediaKeySystemConfiguration/initDataTypes}} attribute to a sequence containing
@@ -1133,6 +1132,7 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
               </ol>
             </li>
           </ol>
+          </li>
           <li>
             Let <var>supported configuration</var> be the result of
             executing the [=Get Supported Configuration=]
