@@ -773,7 +773,7 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
               <li>
                 Set |videoSupported| to the result of running
                 [$check MIME type support$] with
-                |videoMimeType| |configuration|'s
+                |videoMimeType| and |configuration|'s
                 {{MediaEncodingConfiguration/type}}.
               </li>
             </ol>
@@ -792,7 +792,7 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
               </li>
               <li>
                 Set |audioSupported| to the result of running
-                [$check MIME type support$] with |audioMimeType|
+                [$check MIME type support$] with |audioMimeType| and
                 |configuration|'s {{MediaEncodingConfiguration/type}}.
               </li>
             </ol>
@@ -885,7 +885,7 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
                     {{VideoConfiguration/contentType}}.
                   </li>
                   <li>
-                    Set |videoSupported| be the result of running
+                    Set |videoSupported| to be the result of running
                     [$check MIME type support$] with |videoMimeType|,
                     |configuration|'s {{MediaDecodingConfiguration/type}},
                     |configuration|'s {{VideoConfiguration/colorGamut}},
@@ -907,7 +907,7 @@ spec: mimesniff; urlPrefix: https://mimesniff.spec.whatwg.org/#
                   </li>
                   <li>
                     Set |audioSupported| to the result of running
-                    [$check MIME type support$] with |audioMimeType|
+                    [$check MIME type support$] with |audioMimeType| and
                     |configuration|'s {{MediaDecodingConfiguration/type}}.
                   </li>
                 </ol>
